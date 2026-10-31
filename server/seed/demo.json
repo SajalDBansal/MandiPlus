@@ -1,0 +1,2329 @@
+{
+  "meta": {
+    "today": "2026-11-21",
+    "version": 1,
+    "note": "Mock data for the MandiKhata web app. Replace with the Python backend API later."
+  },
+  "firm": {
+    "name": "Bansal Trading Co.",
+    "shortName": "BT",
+    "business": "Commission agent (Aadhti)",
+    "mandi": "Karnal Mandi",
+    "address": "Shop no. [__], New Grain Market, Karnal",
+    "phone": "+91 [phone]",
+    "licenceNo": "[Mandi licence no.]",
+    "financialYear": "2026–27",
+    "upiId": "[your-upi-id]",
+    "cashOpening": 245000,
+    "upiOpening": 110000
+  },
+  "users": [
+    {
+      "id": "u-sajal",
+      "name": "Sajal Bansal",
+      "initials": "SB",
+      "role": "owner",
+      "roleLabel": "Owner · all access",
+      "phone": "98XXX XXX45",
+      "email": "owner@example.com",
+      "voice": true
+    },
+    {
+      "id": "u-deepak",
+      "name": "Deepak",
+      "initials": "DK",
+      "role": "staff",
+      "roleLabel": "Counter 2 · bills & purchase",
+      "phone": "98XXX XXX12",
+      "email": "counter2@example.com",
+      "voice": false
+    }
+  ],
+  "parties": [
+    {
+      "id": "p-rt",
+      "code": "RT-018",
+      "name": "Ramesh Traders",
+      "alias": "Ramesh",
+      "type": "buyer",
+      "phone": "9812045218",
+      "whatsapp": "9812045218",
+      "city": "Panipat",
+      "creditDays": 15,
+      "opening": 0,
+      "openingDate": "2026-10-01",
+      "since": "2021-04-01",
+      "address": "GT Road, Panipat",
+      "creditLimit": 400000
+    },
+    {
+      "id": "p-sg",
+      "code": "SG-022",
+      "name": "Shree Ganesh Foods",
+      "alias": "Ganesh",
+      "type": "buyer",
+      "phone": "9812300102",
+      "whatsapp": "9812300102",
+      "city": "Karnal",
+      "creditDays": 15,
+      "opening": 218500,
+      "openingDate": "2026-11-13",
+      "since": "2021-04-01",
+      "creditLimit": 400000,
+      "openingNote": "Balance b/f · MB-0998"
+    },
+    {
+      "id": "p-as",
+      "code": "AS-031",
+      "name": "Agarwal & Sons",
+      "alias": "Agarwal",
+      "type": "buyer",
+      "phone": "9416000377",
+      "whatsapp": "9416000377",
+      "city": "Kurukshetra",
+      "creditDays": 15,
+      "opening": 196300,
+      "openingDate": "2026-10-18",
+      "since": "2021-04-01",
+      "creditLimit": 200000,
+      "openingNote": "Balance b/f · MB-0962"
+    },
+    {
+      "id": "p-md",
+      "code": "MD-009",
+      "name": "Mahavir Dal Mill",
+      "alias": "Mahavir",
+      "type": "buyer",
+      "phone": "9991200540",
+      "whatsapp": "9991200540",
+      "city": "Karnal",
+      "creditDays": 8,
+      "opening": 22750,
+      "openingDate": "2026-11-12",
+      "since": "2021-04-01",
+      "creditLimit": 250000,
+      "openingNote": "Balance b/f"
+    },
+    {
+      "id": "p-jf",
+      "code": "JF-014",
+      "name": "Jain Flour Mill",
+      "alias": "Jain",
+      "type": "buyer",
+      "phone": "9812500663",
+      "whatsapp": "9812500663",
+      "city": "Gharaunda",
+      "creditDays": 15,
+      "opening": 78000,
+      "openingDate": "2026-10-31",
+      "since": "2021-04-01",
+      "creditLimit": 200000,
+      "openingNote": "Balance b/f · MB-0991"
+    },
+    {
+      "id": "p-kk",
+      "code": "KK-040",
+      "name": "Kapoor Kirana",
+      "alias": "Kapoor Kirana",
+      "type": "buyer",
+      "phone": "9812700881",
+      "whatsapp": "9812700881",
+      "city": "Karnal",
+      "creditDays": 15,
+      "opening": 54500,
+      "openingDate": "2026-11-11",
+      "since": "2021-04-01",
+      "creditLimit": 100000,
+      "openingNote": "Balance b/f · MB-1003"
+    },
+    {
+      "id": "p-sa",
+      "code": "SA-027",
+      "name": "Sethi Agro",
+      "alias": "Sethi",
+      "type": "buyer",
+      "phone": "9896100274",
+      "whatsapp": "9896100274",
+      "city": "Indri",
+      "creditDays": 15,
+      "opening": 27000,
+      "openingDate": "2026-11-16",
+      "since": "2021-04-01",
+      "creditLimit": 100000,
+      "openingNote": "Balance b/f"
+    },
+    {
+      "id": "p-gb",
+      "code": "GB-012",
+      "name": "Goyal Brothers",
+      "alias": "Goyal",
+      "type": "buyer",
+      "phone": "9812800122",
+      "whatsapp": "9812800122",
+      "city": "Karnal",
+      "creditDays": 15,
+      "opening": 16200,
+      "openingDate": "2026-11-15",
+      "since": "2021-04-01",
+      "creditLimit": 100000,
+      "openingNote": "Balance b/f"
+    },
+    {
+      "id": "p-np",
+      "code": "NP-033",
+      "name": "New Punjab Traders",
+      "alias": "New Punjab",
+      "type": "buyer",
+      "phone": "9416200933",
+      "whatsapp": "9416200933",
+      "city": "Ambala",
+      "creditDays": 15,
+      "opening": 31500,
+      "openingDate": "2026-10-26",
+      "since": "2021-04-01",
+      "creditLimit": 100000,
+      "openingNote": "Balance b/f · MB-0979"
+    },
+    {
+      "id": "p-bf",
+      "code": "BF-019",
+      "name": "Bhatia Foods",
+      "alias": "Bhatia",
+      "type": "buyer",
+      "phone": "9812600191",
+      "whatsapp": "9812600191",
+      "city": "Karnal",
+      "creditDays": 15,
+      "opening": 12000,
+      "openingDate": "2026-11-14",
+      "since": "2021-04-01",
+      "creditLimit": 100000,
+      "openingNote": "Balance b/f"
+    },
+    {
+      "id": "p-ls",
+      "code": "LS-044",
+      "name": "Laxmi Store",
+      "alias": "Laxmi",
+      "type": "buyer",
+      "phone": "9896300448",
+      "whatsapp": "9896300448",
+      "city": "Nilokheri",
+      "creditDays": 15,
+      "opening": 11400,
+      "openingDate": "2026-11-17",
+      "since": "2021-04-01",
+      "creditLimit": 100000,
+      "openingNote": "Balance b/f"
+    },
+    {
+      "id": "p-sr",
+      "code": "SR-051",
+      "name": "Singla Rice",
+      "alias": "Singla",
+      "type": "buyer",
+      "phone": "9812900515",
+      "whatsapp": "9812900515",
+      "city": "Taraori",
+      "creditDays": 15,
+      "opening": 5900,
+      "openingDate": "2026-11-18",
+      "since": "2021-04-01",
+      "creditLimit": 100000,
+      "openingNote": "Balance b/f"
+    },
+    {
+      "id": "p-am",
+      "code": "AM-058",
+      "name": "Arora Masala",
+      "alias": "Arora",
+      "type": "buyer",
+      "phone": "9416500580",
+      "whatsapp": "9416500580",
+      "city": "Karnal",
+      "creditDays": 15,
+      "opening": 3200,
+      "openingDate": "2026-11-18",
+      "since": "2021-04-01",
+      "creditLimit": 100000,
+      "openingNote": "Balance b/f"
+    },
+    {
+      "id": "p-cc",
+      "code": "CC-061",
+      "name": "Chawla & Co",
+      "alias": "Chawla",
+      "type": "buyer",
+      "phone": "9812100613",
+      "whatsapp": "9812100613",
+      "city": "Panipat",
+      "creditDays": 15,
+      "opening": 0,
+      "openingDate": "2026-10-01",
+      "since": "2021-04-01",
+      "creditLimit": 100000
+    },
+    {
+      "id": "p-wk",
+      "code": "WK-000",
+      "name": "Walk-in buyer",
+      "alias": "Walk-in",
+      "type": "buyer",
+      "phone": "",
+      "whatsapp": "",
+      "city": "Karnal Mandi",
+      "creditDays": 0,
+      "opening": 0,
+      "openingDate": "2026-10-01",
+      "since": "2021-04-01"
+    },
+    {
+      "id": "p-ks",
+      "code": "KS-101",
+      "name": "Kisan Seva Kendra",
+      "alias": "Seva Kendra",
+      "type": "supplier",
+      "phone": "9812400811",
+      "whatsapp": "9812400811",
+      "city": "Karnal",
+      "creditDays": 7,
+      "opening": -240000,
+      "openingDate": "2026-11-11",
+      "since": "2021-04-01",
+      "openingDue": "2026-11-25",
+      "openingNote": "Seed & fertiliser"
+    },
+    {
+      "id": "p-ry",
+      "code": "RY-115",
+      "name": "Raju Yadav",
+      "alias": "Raju",
+      "type": "kisan",
+      "phone": "9729000266",
+      "whatsapp": "9729000266",
+      "city": "Kunjpura",
+      "creditDays": 15,
+      "opening": 0,
+      "openingDate": "2026-10-01",
+      "since": "2021-04-01"
+    },
+    {
+      "id": "p-gf",
+      "code": "GF-108",
+      "name": "Gurmeet Farms",
+      "alias": "Gurmeet",
+      "type": "kisan",
+      "phone": "9812000734",
+      "whatsapp": "9812000734",
+      "city": "Taraori",
+      "creditDays": 7,
+      "opening": -112000,
+      "openingDate": "2026-11-14",
+      "since": "2021-04-01",
+      "openingDue": "2026-11-28",
+      "openingNote": "PB-305 · mustard"
+    },
+    {
+      "id": "p-hs",
+      "code": "HS-104",
+      "name": "Harpal Singh",
+      "alias": "Harpal",
+      "type": "kisan",
+      "phone": "9416800059",
+      "whatsapp": "9416800059",
+      "city": "Nissing",
+      "creditDays": 7,
+      "opening": -72000,
+      "openingDate": "2026-11-10",
+      "since": "2021-04-01",
+      "openingDue": "2026-11-24",
+      "openingNote": "PB-298 · wheat"
+    },
+    {
+      "id": "p-st",
+      "code": "ST-120",
+      "name": "Sharma Transport",
+      "alias": "Sharma",
+      "type": "transporter",
+      "phone": "9812200420",
+      "whatsapp": "9812200420",
+      "city": "Karnal",
+      "creditDays": 7,
+      "opening": -68500,
+      "openingDate": "2026-11-04",
+      "since": "2021-04-01",
+      "openingDue": "2026-11-18",
+      "openingNote": "Freight · 3 trips"
+    },
+    {
+      "id": "p-bs",
+      "code": "BS-111",
+      "name": "Balwinder Singh",
+      "alias": "Balwinder",
+      "type": "kisan",
+      "phone": "9814000377",
+      "whatsapp": "9814000377",
+      "city": "Ludhiana",
+      "creditDays": 7,
+      "opening": -58400,
+      "openingDate": "2026-11-16",
+      "since": "2021-04-01",
+      "openingDue": "2026-11-30",
+      "openingNote": "PB-307 · mustard"
+    },
+    {
+      "id": "p-op",
+      "code": "OP-117",
+      "name": "Om Prakash",
+      "alias": "Om Prakash",
+      "type": "kisan",
+      "phone": "9729100145",
+      "whatsapp": "9729100145",
+      "city": "Assandh",
+      "creditDays": 7,
+      "opening": -46500,
+      "openingDate": "2026-11-13",
+      "since": "2021-04-01",
+      "openingDue": "2026-11-27",
+      "openingNote": "PB-301 · onion"
+    },
+    {
+      "id": "p-sf",
+      "code": "SF-109",
+      "name": "Sukhdev Farms",
+      "alias": "Sukhdev",
+      "type": "kisan",
+      "phone": "9416900604",
+      "whatsapp": "9416900604",
+      "city": "Gharaunda",
+      "creditDays": 7,
+      "opening": -41200,
+      "openingDate": "2026-11-10",
+      "since": "2021-04-01",
+      "openingDue": "2026-11-24",
+      "openingNote": "PB-296 · paddy"
+    },
+    {
+      "id": "p-jk",
+      "code": "JK-130",
+      "name": "Jai Kisan Beej Bhandar",
+      "alias": "Beej Bhandar",
+      "type": "supplier",
+      "phone": "9812600130",
+      "whatsapp": "9812600130",
+      "city": "Karnal",
+      "creditDays": 7,
+      "opening": -36000,
+      "openingDate": "2026-11-21",
+      "since": "2021-04-01",
+      "openingDue": "2026-12-05",
+      "openingNote": "Seed"
+    },
+    {
+      "id": "p-rn",
+      "code": "RN-113",
+      "name": "Ram Niwas",
+      "alias": "Ram Niwas",
+      "type": "kisan",
+      "phone": "9729200113",
+      "whatsapp": "9729200113",
+      "city": "Nilokheri",
+      "creditDays": 7,
+      "opening": -28500,
+      "openingDate": "2026-11-18",
+      "since": "2021-04-01",
+      "openingDue": "2026-12-02",
+      "openingNote": "PB-309 · wheat"
+    },
+    {
+      "id": "p-kb",
+      "code": "KB-132",
+      "name": "Karnal Bardana Co.",
+      "alias": "Bardana",
+      "type": "supplier",
+      "phone": "9812700132",
+      "whatsapp": "9812700132",
+      "city": "Karnal",
+      "creditDays": 7,
+      "opening": -26000,
+      "openingDate": "2026-11-06",
+      "since": "2021-04-01",
+      "openingDue": "2026-11-20",
+      "openingNote": "Gunny bags 2,000"
+    },
+    {
+      "id": "p-mc",
+      "code": "MC-112",
+      "name": "Mehar Chand",
+      "alias": "Mehar Chand",
+      "type": "kisan",
+      "phone": "9416300112",
+      "whatsapp": "9416300112",
+      "city": "Indri",
+      "creditDays": 7,
+      "opening": -22300,
+      "openingDate": "2026-11-17",
+      "since": "2021-04-01",
+      "openingDue": "2026-12-01",
+      "openingNote": "PB-308 · paddy"
+    },
+    {
+      "id": "p-rh",
+      "code": "RH-140",
+      "name": "Rana Hamali Union",
+      "alias": "Hamali",
+      "type": "labour",
+      "phone": "9991300918",
+      "whatsapp": "9991300918",
+      "city": "Karnal Mandi",
+      "creditDays": 7,
+      "opening": -16200,
+      "openingDate": "2026-11-16",
+      "since": "2021-04-01",
+      "openingDue": "2026-11-23",
+      "openingNote": "Weekly hamali"
+    }
+  ],
+  "bills": [
+    {
+      "id": "b-MB-0951",
+      "no": "MB-0951",
+      "kind": "sale",
+      "partyId": "p-rt",
+      "date": "2026-10-18T11:20:00+05:30",
+      "items": [
+        {
+          "id": "it-1",
+          "commodity": "Paddy",
+          "variety": "PB-1121",
+          "bags": 80,
+          "qty": 40,
+          "rate": 2420
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-11-02",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-0988",
+      "no": "MB-0988",
+      "kind": "sale",
+      "partyId": "p-rt",
+      "date": "2026-11-01T12:05:00+05:30",
+      "items": [
+        {
+          "id": "it-2",
+          "commodity": "Mustard",
+          "variety": "RH-725",
+          "bags": 70,
+          "qty": 35,
+          "rate": 5550
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-11-16",
+      "status": "saved",
+      "source": "manual",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1037",
+      "no": "MB-1037",
+      "kind": "sale",
+      "partyId": "p-md",
+      "date": "2026-11-20T16:10:00+05:30",
+      "items": [
+        {
+          "id": "it-3",
+          "commodity": "Mustard",
+          "variety": "RH-725",
+          "bags": 50,
+          "qty": 25,
+          "rate": 5650
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-11-28",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal",
+      "editedAt": "2026-11-21T10:18:00+05:30",
+      "history": [
+        {
+          "at": "2026-11-21T10:18:00+05:30",
+          "field": "Mustard rate / qtl",
+          "from": "5600",
+          "to": "5650"
+        }
+      ]
+    },
+    {
+      "id": "b-MB-1018",
+      "no": "MB-1018",
+      "kind": "sale",
+      "partyId": "p-kk",
+      "date": "2026-11-21T09:10:00+05:30",
+      "items": [
+        {
+          "id": "it-4",
+          "commodity": "Wheat",
+          "variety": "HD-2967",
+          "bags": 30,
+          "qty": 15,
+          "rate": 2440
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "cash",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1019",
+      "no": "MB-1019",
+      "kind": "sale",
+      "partyId": "p-gb",
+      "date": "2026-11-21T09:15:00+05:30",
+      "items": [
+        {
+          "id": "it-5",
+          "commodity": "Wheat",
+          "variety": "HD-2967",
+          "bags": 18,
+          "qty": 8.8,
+          "rate": 2450
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-12-06",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1020",
+      "no": "MB-1020",
+      "kind": "sale",
+      "partyId": "p-sg",
+      "date": "2026-11-21T09:25:00+05:30",
+      "items": [
+        {
+          "id": "it-6",
+          "commodity": "Mustard",
+          "variety": "RH-725",
+          "bags": 25,
+          "qty": 12.5,
+          "rate": 5650
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "upi",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal",
+      "upiRef": "4471"
+    },
+    {
+      "id": "b-MB-1024",
+      "no": "MB-1024",
+      "kind": "sale",
+      "partyId": "p-ls",
+      "date": "2026-11-21T10:05:00+05:30",
+      "items": [
+        {
+          "id": "it-7",
+          "commodity": "Wheat",
+          "variety": "HD-2967",
+          "bags": 42,
+          "qty": 21,
+          "rate": 2450
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "cash",
+      "status": "saved",
+      "source": "manual",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1025",
+      "no": "MB-1025",
+      "kind": "sale",
+      "partyId": "p-sa",
+      "date": "2026-11-21T10:12:00+05:30",
+      "items": [
+        {
+          "id": "it-8",
+          "commodity": "Mustard",
+          "variety": "RH-725",
+          "bags": 6,
+          "qty": 3.2,
+          "rate": 5650
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-12-06",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1027",
+      "no": "MB-1027",
+      "kind": "sale",
+      "partyId": "p-jf",
+      "date": "2026-11-21T10:30:00+05:30",
+      "items": [
+        {
+          "id": "it-9",
+          "commodity": "Wheat",
+          "variety": "HD-2967",
+          "bags": 68,
+          "qty": 34,
+          "rate": 2440
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "upi",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal",
+      "upiRef": "9012"
+    },
+    {
+      "id": "b-MB-1028",
+      "no": "MB-1028",
+      "kind": "sale",
+      "partyId": "p-bf",
+      "date": "2026-11-21T10:26:00+05:30",
+      "items": [
+        {
+          "id": "it-10",
+          "commodity": "Chana",
+          "variety": "Desi",
+          "bags": 4,
+          "qty": 2.2,
+          "rate": 5450
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-12-06",
+      "status": "saved",
+      "source": "manual",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1030",
+      "no": "MB-1030",
+      "kind": "sale",
+      "partyId": "p-sr",
+      "date": "2026-11-21T10:48:00+05:30",
+      "items": [
+        {
+          "id": "it-11",
+          "commodity": "Paddy",
+          "variety": "PB-1121",
+          "bags": 5,
+          "qty": 2.4,
+          "rate": 3850
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-12-06",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1032",
+      "no": "MB-1032",
+      "kind": "sale",
+      "partyId": "p-am",
+      "date": "2026-11-21T11:05:00+05:30",
+      "items": [
+        {
+          "id": "it-12",
+          "commodity": "Mustard",
+          "variety": "RH-725",
+          "bags": 3,
+          "qty": 1.4,
+          "rate": 5650
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-12-06",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1031",
+      "no": "MB-1031",
+      "kind": "sale",
+      "partyId": "p-wk",
+      "date": "2026-11-21T11:15:00+05:30",
+      "items": [
+        {
+          "id": "it-13",
+          "commodity": "Wheat",
+          "variety": "HD-2967",
+          "bags": 74,
+          "qty": 37,
+          "rate": 2450
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "cash",
+      "status": "saved",
+      "source": "manual",
+      "createdBy": "u-deepak"
+    },
+    {
+      "id": "b-MB-1033",
+      "no": "MB-1033",
+      "kind": "sale",
+      "partyId": "p-md",
+      "date": "2026-11-21T11:30:00+05:30",
+      "items": [
+        {
+          "id": "it-14",
+          "commodity": "Chana",
+          "variety": "Desi",
+          "bags": 20,
+          "qty": 10,
+          "rate": 5450
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "upi",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal",
+      "upiRef": "3358"
+    },
+    {
+      "id": "b-MB-1034",
+      "no": "MB-1034",
+      "kind": "sale",
+      "partyId": "p-cc",
+      "date": "2026-11-21T11:20:00+05:30",
+      "items": [
+        {
+          "id": "it-15",
+          "commodity": "Wheat",
+          "variety": "HD-2967",
+          "bags": 6,
+          "qty": 3.1,
+          "rate": 2450
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-12-06",
+      "status": "saved",
+      "source": "manual",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1035",
+      "no": "MB-1035",
+      "kind": "sale",
+      "partyId": "p-ls",
+      "date": "2026-11-21T11:40:00+05:30",
+      "items": [
+        {
+          "id": "it-16",
+          "commodity": "Onion",
+          "variety": "Nashik red",
+          "bags": 11,
+          "qty": 5.6,
+          "rate": 1250
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-12-06",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1036",
+      "no": "MB-1036",
+      "kind": "sale",
+      "partyId": "p-wk",
+      "date": "2026-11-21T11:52:00+05:30",
+      "items": [
+        {
+          "id": "it-17",
+          "commodity": "Onion",
+          "variety": "Nashik red",
+          "bags": 16,
+          "qty": 8,
+          "rate": 1250
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "cash",
+      "status": "saved",
+      "source": "manual",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-MB-1042",
+      "no": "MB-1042",
+      "kind": "sale",
+      "partyId": "p-rt",
+      "date": "2026-11-21T10:42:00+05:30",
+      "items": [
+        {
+          "id": "it-18",
+          "commodity": "Wheat",
+          "variety": "HD-2967",
+          "bags": 80,
+          "qty": 40,
+          "rate": 2450
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-aadhat",
+          "label": "Aadhat",
+          "kind": "percent",
+          "value": 2,
+          "sign": 1
+        },
+        {
+          "id": "c-mandi",
+          "label": "Mandi fee",
+          "kind": "percent",
+          "value": 1,
+          "sign": 1
+        },
+        {
+          "id": "c-pall",
+          "label": "Palledari",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": 1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-12-06",
+      "status": "draft",
+      "source": "voice",
+      "createdBy": "u-sajal",
+      "vehicleNo": "HR 38 T 1190"
+    },
+    {
+      "id": "b-PB-311",
+      "no": "PB-311",
+      "kind": "purchase",
+      "partyId": "p-hs",
+      "date": "2026-11-21T09:40:00+05:30",
+      "items": [
+        {
+          "id": "it-19",
+          "commodity": "Wheat",
+          "variety": "HD-2967",
+          "bags": 84,
+          "qty": 42,
+          "rate": 2425
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-hamali",
+          "label": "Hamali",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": -1
+        }
+      ],
+      "mode": "cash",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-PB-312",
+      "no": "PB-312",
+      "kind": "purchase",
+      "partyId": "p-gf",
+      "date": "2026-11-21T09:50:00+05:30",
+      "items": [
+        {
+          "id": "it-20",
+          "commodity": "Mustard",
+          "variety": "RH-725",
+          "bags": 36,
+          "qty": 18,
+          "rate": 5650
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-hamali",
+          "label": "Hamali",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": -1
+        }
+      ],
+      "mode": "upi",
+      "status": "saved",
+      "source": "manual",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-PB-313",
+      "no": "PB-313",
+      "kind": "purchase",
+      "partyId": "p-ry",
+      "date": "2026-11-21T09:55:00+05:30",
+      "items": [
+        {
+          "id": "it-21",
+          "commodity": "Chana",
+          "variety": "Desi",
+          "bags": 48,
+          "qty": 24,
+          "rate": 5200
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-hamali",
+          "label": "Hamali",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": -1
+        }
+      ],
+      "mode": "udhaar",
+      "dueDate": "2026-12-06",
+      "status": "saved",
+      "source": "voice",
+      "createdBy": "u-sajal"
+    },
+    {
+      "id": "b-PB-314",
+      "no": "PB-314",
+      "kind": "purchase",
+      "partyId": "p-op",
+      "date": "2026-11-21T10:52:00+05:30",
+      "items": [
+        {
+          "id": "it-22",
+          "commodity": "Onion",
+          "variety": "Nashik red",
+          "bags": 60,
+          "qty": 30,
+          "rate": 1195
+        }
+      ],
+      "charges": [
+        {
+          "id": "c-hamali",
+          "label": "Hamali",
+          "kind": "perQtl",
+          "value": 12,
+          "sign": -1
+        }
+      ],
+      "mode": "cash",
+      "status": "saved",
+      "source": "manual",
+      "createdBy": "u-sajal"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-412",
+      "no": "RC-0412",
+      "partyId": "p-rt",
+      "date": "2026-11-14T15:30:00+05:30",
+      "amount": 60000,
+      "mode": "upi",
+      "direction": "in",
+      "kind": "receipt",
+      "particulars": "Payment received · adjusted against MB-0988",
+      "against": "MB-0988",
+      "source": "manual"
+    },
+    {
+      "id": "pay-087",
+      "no": "EX-087",
+      "partyId": "p-rh",
+      "date": "2026-11-21T10:20:00+05:30",
+      "amount": 4800,
+      "mode": "cash",
+      "direction": "out",
+      "kind": "expense",
+      "particulars": "Hamali · Rana Hamali Union",
+      "source": "manual"
+    },
+    {
+      "id": "pay-204",
+      "no": "TR-204",
+      "partyId": "p-st",
+      "date": "2026-11-21T11:00:00+05:30",
+      "amount": 14200,
+      "mode": "upi",
+      "direction": "out",
+      "kind": "expense",
+      "particulars": "Freight · PB 10 CK 7788",
+      "source": "manual"
+    },
+    {
+      "id": "pay-415",
+      "no": "RC-0415",
+      "partyId": "p-sa",
+      "date": "2026-11-21T11:48:00+05:30",
+      "amount": 8000,
+      "mode": "cash",
+      "direction": "in",
+      "kind": "receipt",
+      "particulars": "Part payment received",
+      "source": "voice"
+    }
+  ],
+  "trips": [
+    {
+      "id": "t-1",
+      "vehicleNo": "HR 26 AB 4521",
+      "status": "transit",
+      "from": "Karnal",
+      "to": "Azadpur, Delhi",
+      "departure": "2026-11-21T07:10:00+05:30",
+      "eta": "2026-11-21T16:30:00+05:30",
+      "progress": 64,
+      "load": "Wheat",
+      "qty": 120,
+      "billNo": "MB-1016",
+      "driver": "Satbir",
+      "driverPhone": "9991400221",
+      "freight": 18500,
+      "freightPaid": "unpaid",
+      "transporterId": "p-st"
+    },
+    {
+      "id": "t-2",
+      "vehicleNo": "UP 15 BT 2207",
+      "status": "transit",
+      "from": "Karnal",
+      "to": "Saharanpur",
+      "departure": "2026-11-21T09:30:00+05:30",
+      "eta": "2026-11-21T15:00:00+05:30",
+      "progress": 35,
+      "load": "Mustard",
+      "qty": 60,
+      "billNo": "MB-1021",
+      "driver": "Imran",
+      "driverPhone": "9719000412",
+      "freight": 12400,
+      "freightPaid": "unpaid",
+      "transporterId": "p-st"
+    },
+    {
+      "id": "t-3",
+      "vehicleNo": "PB 10 CK 7788",
+      "status": "loading",
+      "from": "Ludhiana",
+      "to": "Karnal Mandi",
+      "departure": "2026-11-21T10:40:00+05:30",
+      "eta": "2026-11-21T19:00:00+05:30",
+      "progress": 8,
+      "load": "Mustard",
+      "qty": 80,
+      "billNo": "PB-316",
+      "driver": "Balwinder",
+      "driverPhone": "9814100788",
+      "freight": 14200,
+      "freightPaid": "paid-upi",
+      "transporterId": "p-st"
+    },
+    {
+      "id": "t-4",
+      "vehicleNo": "HR 38 T 1190",
+      "status": "scheduled",
+      "from": "Karnal Mandi",
+      "to": "Panipat",
+      "departure": "2026-11-21T14:00:00+05:30",
+      "eta": "2026-11-21T15:30:00+05:30",
+      "progress": 0,
+      "load": "Wheat",
+      "qty": 40,
+      "billNo": "MB-1042",
+      "driver": "Not assigned",
+      "driverPhone": "",
+      "freight": 6500,
+      "freightPaid": "buyer"
+    },
+    {
+      "id": "t-5",
+      "vehicleNo": "RJ 14 GD 3310",
+      "status": "delivered",
+      "from": "Karnal Mandi",
+      "to": "Jaipur",
+      "departure": "2026-11-20T18:00:00+05:30",
+      "eta": "2026-11-21T08:45:00+05:30",
+      "progress": 100,
+      "load": "Chana",
+      "qty": 95,
+      "billNo": "MB-1008",
+      "driver": "Raju Meena",
+      "driverPhone": "9414000331",
+      "freight": 21000,
+      "freightPaid": "unpaid",
+      "note": "POD received"
+    },
+    {
+      "id": "t-6",
+      "vehicleNo": "HR 05 AQ 6620",
+      "status": "delivered",
+      "from": "Kaithal",
+      "to": "Karnal Mandi",
+      "departure": "2026-11-21T06:00:00+05:30",
+      "eta": "2026-11-21T08:10:00+05:30",
+      "progress": 100,
+      "load": "Paddy",
+      "qty": 110,
+      "billNo": "PB-310",
+      "driver": "Jagdish",
+      "driverPhone": "9812300662",
+      "freight": 9800,
+      "freightPaid": "unpaid",
+      "note": "POD received"
+    }
+  ],
+  "stock": [
+    {
+      "id": "s-wheat",
+      "commodity": "Wheat",
+      "hindi": "Gehun",
+      "variety": "HD-2967, PBW-343",
+      "stockQty": 1120,
+      "avgCost": 2425,
+      "rate": 2450,
+      "rateChange": 25,
+      "daysInGodown": 4,
+      "avgDailySale": 96
+    },
+    {
+      "id": "s-paddy",
+      "commodity": "Paddy",
+      "hindi": "Dhaan",
+      "variety": "PB-1121",
+      "stockQty": 860,
+      "avgCost": 2320,
+      "rate": 3850,
+      "rateChange": 0,
+      "daysInGodown": 6,
+      "avgDailySale": 40
+    },
+    {
+      "id": "s-mustard",
+      "commodity": "Mustard",
+      "hindi": "Sarson",
+      "variety": "RH-725",
+      "stockQty": 340,
+      "avgCost": 5600,
+      "rate": 5650,
+      "rateChange": 50,
+      "daysInGodown": 5,
+      "avgDailySale": 22
+    },
+    {
+      "id": "s-chana",
+      "commodity": "Chana",
+      "hindi": "Chana",
+      "variety": "Desi",
+      "stockQty": 290,
+      "avgCost": 5200,
+      "rate": 5450,
+      "rateChange": -30,
+      "daysInGodown": 3,
+      "avgDailySale": 14
+    },
+    {
+      "id": "s-onion",
+      "commodity": "Onion",
+      "hindi": "Pyaaz",
+      "variety": "Nashik red",
+      "stockQty": 150,
+      "avgCost": 1195,
+      "rate": 1250,
+      "rateChange": 55,
+      "daysInGodown": 9,
+      "avgDailySale": 12
+    },
+    {
+      "id": "s-moong",
+      "commodity": "Moong",
+      "hindi": "Moong",
+      "variety": "SML-668",
+      "stockQty": 100,
+      "avgCost": 7800,
+      "rate": 8100,
+      "rateChange": 0,
+      "daysInGodown": 11,
+      "avgDailySale": 18
+    }
+  ],
+  "activity": [
+    {
+      "id": "a-48",
+      "seq": 48,
+      "at": "2026-11-21T11:48:00+05:30",
+      "source": "voice",
+      "kind": "payment",
+      "who": "Sajal via Munim",
+      "title": "Receipt RC-0415 · Sethi Agro",
+      "detail": "Cash ₹8,000 received",
+      "quote": "Sethi ne 8 hazaar cash diya",
+      "status": "done",
+      "href": "/parties/p-sa"
+    },
+    {
+      "id": "a-47",
+      "seq": 47,
+      "at": "2026-11-21T11:40:00+05:30",
+      "source": "voice",
+      "kind": "bill",
+      "who": "Sajal via Munim",
+      "title": "Sale bill MB-1035 · Laxmi Store",
+      "detail": "Onion 5.6 qtl · Udhaar",
+      "quote": "Laxmi Store ko 5.6 quintal pyaaz udhaar mein",
+      "status": "done",
+      "href": "/bills/MB-1035"
+    },
+    {
+      "id": "a-46",
+      "seq": 46,
+      "at": "2026-11-21T11:30:00+05:30",
+      "source": "voice",
+      "kind": "bill",
+      "who": "Sajal via Munim",
+      "title": "Sale bill MB-1033 · Mahavir Dal Mill",
+      "detail": "Chana 10 qtl · UPI · txn ••3358",
+      "quote": "Mahavir ko 10 quintal chana, UPI aa gaya",
+      "status": "done",
+      "href": "/bills/MB-1033"
+    },
+    {
+      "id": "a-45",
+      "seq": 45,
+      "at": "2026-11-21T11:15:00+05:30",
+      "source": "manual",
+      "kind": "bill",
+      "who": "Deepak · counter 2",
+      "title": "Sale bill MB-1031 · Walk-in buyer",
+      "detail": "Wheat 37 qtl · Cash",
+      "status": "done",
+      "href": "/bills/MB-1031"
+    },
+    {
+      "id": "a-44",
+      "seq": 44,
+      "at": "2026-11-21T11:00:00+05:30",
+      "source": "manual",
+      "kind": "expense",
+      "who": "Sajal",
+      "title": "Freight paid · PB 10 CK 7788",
+      "detail": "UPI ₹14,200 to Sharma Transport · TR-204",
+      "status": "done",
+      "href": "/transport"
+    },
+    {
+      "id": "a-43",
+      "seq": 43,
+      "at": "2026-11-21T10:52:00+05:30",
+      "source": "manual",
+      "kind": "purchase",
+      "who": "Deepak · counter 2",
+      "title": "Purchase PB-314 · Om Prakash",
+      "detail": "Onion 30 qtl × ₹1,195 · Cash",
+      "status": "done",
+      "href": "/bills/PB-314"
+    },
+    {
+      "id": "a-42",
+      "seq": 42,
+      "at": "2026-11-21T10:46:00+05:30",
+      "source": "voice",
+      "kind": "query",
+      "who": "Sajal via Munim",
+      "title": "Asked outstanding of Ramesh Traders",
+      "detail": "Answered with balance and overdue bills",
+      "quote": "Ramesh ka total outstanding kitna hai?",
+      "status": "done",
+      "href": "/parties/p-rt"
+    },
+    {
+      "id": "a-41",
+      "seq": 41,
+      "at": "2026-11-21T10:42:00+05:30",
+      "source": "voice",
+      "kind": "bill",
+      "who": "Sajal via Munim",
+      "title": "Draft sale bill MB-1042 · Ramesh Traders",
+      "detail": "Wheat 40 qtl × ₹2,450 · Udhaar · overdue warning shown",
+      "quote": "Ramesh Traders ka bill banao, 40 quintal gehun 2,450 pe",
+      "status": "waiting",
+      "href": "/bills/MB-1042"
+    },
+    {
+      "id": "a-40",
+      "seq": 40,
+      "at": "2026-11-21T10:35:00+05:30",
+      "source": "voice",
+      "kind": "bill",
+      "who": "Sajal via Munim",
+      "title": "Sale bill MB-1029 cancelled",
+      "detail": "Wrong party picked — undone within 10 s",
+      "quote": "Nahi nahi, galat party, cancel karo",
+      "status": "undone"
+    },
+    {
+      "id": "a-39",
+      "seq": 39,
+      "at": "2026-11-21T10:20:00+05:30",
+      "source": "manual",
+      "kind": "expense",
+      "who": "Sajal",
+      "title": "Expense EX-087 · Hamali",
+      "detail": "Cash ₹4,800 · Rana Hamali Union",
+      "status": "done",
+      "href": "/ledgers"
+    },
+    {
+      "id": "a-38",
+      "seq": 38,
+      "at": "2026-11-21T10:18:00+05:30",
+      "source": "voice",
+      "kind": "update",
+      "who": "Sajal via Munim",
+      "title": "Updated MB-1037 · Mahavir Dal Mill",
+      "detail": "Mustard rate ₹5,600 → ₹5,650",
+      "quote": "MB-1037 mein rate 5,650 kar do",
+      "status": "done",
+      "href": "/bills/MB-1037"
+    },
+    {
+      "id": "a-37",
+      "seq": 37,
+      "at": "2026-11-21T09:55:00+05:30",
+      "source": "voice",
+      "kind": "purchase",
+      "who": "Sajal via Munim",
+      "title": "Purchase PB-313 · Raju Yadav",
+      "detail": "Chana 24 qtl × ₹5,200 · Udhaar",
+      "quote": "Raju Yadav se 24 quintal chana udhaar pe liya",
+      "status": "done",
+      "href": "/bills/PB-313"
+    },
+    {
+      "id": "a-36",
+      "seq": 36,
+      "at": "2026-11-21T09:40:00+05:30",
+      "source": "voice",
+      "kind": "transport",
+      "who": "Sajal via Munim",
+      "title": "Truck RJ 14 GD 3310 marked delivered",
+      "detail": "Jaipur · POD photo attached",
+      "quote": "Jaipur wali gaadi pahunch gayi",
+      "status": "done",
+      "href": "/transport"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-1",
+      "kind": "payment",
+      "tone": "danger",
+      "tag": "DUE",
+      "title": "Ramesh Traders is close to the credit limit",
+      "detail": "Draft MB-1042 takes the balance to 85% of ₹4,00,000 · ₹2,40,580 already overdue",
+      "at": "2026-11-21T10:42:00+05:30",
+      "href": "/dashboard",
+      "action": "Review draft",
+      "read": false
+    },
+    {
+      "id": "n-2",
+      "kind": "payment",
+      "tone": "danger",
+      "tag": "DUE",
+      "title": "Agarwal & Sons payment overdue",
+      "detail": "₹1,96,300 was due on 02 Nov",
+      "at": "2026-11-21T09:00:00+05:30",
+      "href": "/share?kind=reminder&party=p-as",
+      "action": "Send reminder on WhatsApp",
+      "read": false
+    },
+    {
+      "id": "n-3",
+      "kind": "payment",
+      "tone": "brand",
+      "tag": "PAY",
+      "title": "Kisan Seva Kendra due in 4 days",
+      "detail": "You need to pay ₹2,40,000 by 25 Nov",
+      "at": "2026-11-21T09:00:00+05:30",
+      "href": "/creditors",
+      "action": "Open creditors",
+      "read": false
+    },
+    {
+      "id": "n-4",
+      "kind": "transport",
+      "tone": "brand",
+      "tag": "TRK",
+      "title": "HR 26 AB 4521 running 40 min late",
+      "detail": "New ETA 5:10 PM to Azadpur",
+      "at": "2026-11-21T12:20:00+05:30",
+      "href": "/transport",
+      "action": "View trip",
+      "read": false
+    },
+    {
+      "id": "n-5",
+      "kind": "transport",
+      "tone": "success",
+      "tag": "TRK",
+      "title": "RJ 14 GD 3310 reached Jaipur",
+      "detail": "POD photo received · freight ₹21,000 to pay",
+      "at": "2026-11-21T08:45:00+05:30",
+      "href": "/transport",
+      "action": "View trip",
+      "read": true
+    },
+    {
+      "id": "n-6",
+      "kind": "report",
+      "tone": "neutral",
+      "tag": "PDF",
+      "title": "Yesterday’s sales report is ready",
+      "detail": "Sales-report_20-Nov-2026.pdf · created at 8:00 PM",
+      "at": "2026-11-20T20:00:00+05:30",
+      "href": "/documents/report/sales",
+      "action": "View PDF",
+      "read": true
+    },
+    {
+      "id": "n-7",
+      "kind": "stock",
+      "tone": "brand",
+      "tag": "STK",
+      "title": "Moong stock is low",
+      "detail": "100 qtl left · about 18 qtl sold per day",
+      "at": "2026-11-20T18:00:00+05:30",
+      "href": "/stock",
+      "action": "Open stock",
+      "read": true
+    }
+  ],
+  "series": {
+    "d7": [
+      {
+        "label": "Sun 15",
+        "sales": 320000,
+        "purchase": 260000,
+        "cash": 128000,
+        "upi": 134400,
+        "udhaar": 57600
+      },
+      {
+        "label": "Mon 16",
+        "sales": 410000,
+        "purchase": 340000,
+        "cash": 147600,
+        "upi": 188600,
+        "udhaar": 73800
+      },
+      {
+        "label": "Tue 17",
+        "sales": 280000,
+        "purchase": 220000,
+        "cash": 117600,
+        "upi": 112000,
+        "udhaar": 50400
+      },
+      {
+        "label": "Wed 18",
+        "sales": 460000,
+        "purchase": 380000,
+        "cash": 170200,
+        "upi": 207000,
+        "udhaar": 82800
+      },
+      {
+        "label": "Thu 19",
+        "sales": 390000,
+        "purchase": 310000,
+        "cash": 152100,
+        "upi": 167700,
+        "udhaar": 70200
+      },
+      {
+        "label": "Fri 20",
+        "sales": 520000,
+        "purchase": 400000,
+        "cash": 182000,
+        "upi": 244400,
+        "udhaar": 93600
+      }
+    ],
+    "d30": [
+      {
+        "label": "23 Oct",
+        "sales": 529650,
+        "purchase": 439600,
+        "cash": 217157,
+        "upi": 238343,
+        "udhaar": 74150
+      },
+      {
+        "label": "24 Oct",
+        "sales": 521750,
+        "purchase": 396500,
+        "cash": 208700,
+        "upi": 229570,
+        "udhaar": 83480
+      },
+      {
+        "label": "25 Oct",
+        "sales": 423800,
+        "purchase": 343300,
+        "cash": 165282,
+        "upi": 182234,
+        "udhaar": 76284
+      },
+      {
+        "label": "26 Oct",
+        "sales": 505900,
+        "purchase": 374350,
+        "cash": 192242,
+        "upi": 227655,
+        "udhaar": 86003
+      },
+      {
+        "label": "27 Oct",
+        "sales": 498000,
+        "purchase": 393400,
+        "cash": 184260,
+        "upi": 219120,
+        "udhaar": 94620
+      },
+      {
+        "label": "28 Oct",
+        "sales": 490050,
+        "purchase": 352850,
+        "cash": 200921,
+        "upi": 210722,
+        "udhaar": 78407
+      },
+      {
+        "label": "29 Oct",
+        "sales": 482150,
+        "purchase": 371250,
+        "cash": 192860,
+        "upi": 216968,
+        "udhaar": 72322
+      },
+      {
+        "label": "30 Oct",
+        "sales": 474200,
+        "purchase": 388850,
+        "cash": 184938,
+        "upi": 208648,
+        "udhaar": 80614
+      },
+      {
+        "label": "31 Oct",
+        "sales": 466300,
+        "purchase": 349700,
+        "cash": 177194,
+        "upi": 200509,
+        "udhaar": 88597
+      },
+      {
+        "label": "01 Nov",
+        "sales": 368400,
+        "purchase": 294700,
+        "cash": 136308,
+        "upi": 165780,
+        "udhaar": 66312
+      },
+      {
+        "label": "02 Nov",
+        "sales": 450450,
+        "purchase": 328850,
+        "cash": 184685,
+        "upi": 198198,
+        "udhaar": 67567
+      },
+      {
+        "label": "03 Nov",
+        "sales": 442550,
+        "purchase": 345200,
+        "cash": 177020,
+        "upi": 190297,
+        "udhaar": 75233
+      },
+      {
+        "label": "04 Nov",
+        "sales": 434600,
+        "purchase": 360750,
+        "cash": 169494,
+        "upi": 195570,
+        "udhaar": 69536
+      },
+      {
+        "label": "05 Nov",
+        "sales": 426700,
+        "purchase": 324300,
+        "cash": 162146,
+        "upi": 187748,
+        "udhaar": 76806
+      },
+      {
+        "label": "06 Nov",
+        "sales": 418800,
+        "purchase": 339200,
+        "cash": 154956,
+        "upi": 180084,
+        "udhaar": 83760
+      },
+      {
+        "label": "07 Nov",
+        "sales": 410850,
+        "purchase": 304050,
+        "cash": 168449,
+        "upi": 184883,
+        "udhaar": 57518
+      },
+      {
+        "label": "08 Nov",
+        "sales": 312950,
+        "purchase": 247250,
+        "cash": 125180,
+        "upi": 137698,
+        "udhaar": 50072
+      },
+      {
+        "label": "09 Nov",
+        "sales": 395050,
+        "purchase": 284400,
+        "cash": 154070,
+        "upi": 169872,
+        "udhaar": 71108
+      },
+      {
+        "label": "10 Nov",
+        "sales": 387100,
+        "purchase": 298050,
+        "cash": 147098,
+        "upi": 174195,
+        "udhaar": 65807
+      },
+      {
+        "label": "11 Nov",
+        "sales": 379200,
+        "purchase": 310950,
+        "cash": 140304,
+        "upi": 166848,
+        "udhaar": 72048
+      },
+      {
+        "label": "12 Nov",
+        "sales": 371250,
+        "purchase": 278450,
+        "cash": 152213,
+        "upi": 159638,
+        "udhaar": 59399
+      },
+      {
+        "label": "13 Nov",
+        "sales": 363350,
+        "purchase": 290700,
+        "cash": 145340,
+        "upi": 163508,
+        "udhaar": 54502
+      },
+      {
+        "label": "14 Nov",
+        "sales": 355450,
+        "purchase": 259450,
+        "cash": 138626,
+        "upi": 156398,
+        "udhaar": 60426
+      },
+      {
+        "label": "15 Nov",
+        "sales": 257500,
+        "purchase": 200850,
+        "cash": 97850,
+        "upi": 110725,
+        "udhaar": 48925
+      },
+      {
+        "label": "16 Nov",
+        "sales": 339600,
+        "purchase": 281850,
+        "cash": 125652,
+        "upi": 152820,
+        "udhaar": 61128
+      },
+      {
+        "label": "17 Nov",
+        "sales": 331700,
+        "purchase": 252050,
+        "cash": 135997,
+        "upi": 145948,
+        "udhaar": 49755
+      },
+      {
+        "label": "18 Nov",
+        "sales": 323750,
+        "purchase": 262250,
+        "cash": 129500,
+        "upi": 139213,
+        "udhaar": 55037
+      },
+      {
+        "label": "19 Nov",
+        "sales": 315850,
+        "purchase": 233700,
+        "cash": 123182,
+        "upi": 142133,
+        "udhaar": 50535
+      },
+      {
+        "label": "20 Nov",
+        "sales": 307900,
+        "purchase": 243250,
+        "cash": 117002,
+        "upi": 135476,
+        "udhaar": 55422
+      }
+    ],
+    "m12": [
+      {
+        "label": "Dec",
+        "sales": 8600000,
+        "purchase": 6708000,
+        "cash": 3268000,
+        "upi": 3784000,
+        "udhaar": 1548000
+      },
+      {
+        "label": "Jan",
+        "sales": 9400000,
+        "purchase": 7332000,
+        "cash": 3572000,
+        "upi": 4136000,
+        "udhaar": 1692000
+      },
+      {
+        "label": "Feb",
+        "sales": 7800000,
+        "purchase": 6084000,
+        "cash": 2964000,
+        "upi": 3432000,
+        "udhaar": 1404000
+      },
+      {
+        "label": "Mar",
+        "sales": 10900000,
+        "purchase": 8502000,
+        "cash": 4142000,
+        "upi": 4796000,
+        "udhaar": 1962000
+      },
+      {
+        "label": "Apr",
+        "sales": 14200000,
+        "purchase": 11076000,
+        "cash": 5396000,
+        "upi": 6248000,
+        "udhaar": 2556000
+      },
+      {
+        "label": "May",
+        "sales": 12600000,
+        "purchase": 9828000,
+        "cash": 4788000,
+        "upi": 5544000,
+        "udhaar": 2268000
+      },
+      {
+        "label": "Jun",
+        "sales": 6900000,
+        "purchase": 5382000,
+        "cash": 2622000,
+        "upi": 3036000,
+        "udhaar": 1242000
+      },
+      {
+        "label": "Jul",
+        "sales": 5800000,
+        "purchase": 4524000,
+        "cash": 2204000,
+        "upi": 2552000,
+        "udhaar": 1044000
+      },
+      {
+        "label": "Aug",
+        "sales": 6400000,
+        "purchase": 4992000,
+        "cash": 2432000,
+        "upi": 2816000,
+        "udhaar": 1152000
+      },
+      {
+        "label": "Sep",
+        "sales": 8100000,
+        "purchase": 6318000,
+        "cash": 3078000,
+        "upi": 3564000,
+        "udhaar": 1458000
+      },
+      {
+        "label": "Oct",
+        "sales": 11700000,
+        "purchase": 9126000,
+        "cash": 4446000,
+        "upi": 5148000,
+        "udhaar": 2106000
+      },
+      {
+        "label": "Nov",
+        "sales": 7900000,
+        "purchase": 6162000,
+        "cash": 3002000,
+        "upi": 3476000,
+        "udhaar": 1422000
+      }
+    ]
+  },
+  "settings": {
+    "wakeWord": "Hey Munim",
+    "language": "hinglish",
+    "confirmBeforeSave": true,
+    "warnOverdue": true,
+    "readTotals": true,
+    "voiceOwnerOnly": false,
+    "aadhatPct": 2,
+    "mandiFeePct": 1,
+    "palledariPerQtl": 12,
+    "hamaliPerQtl": 12,
+    "weighingFlat": 250,
+    "defaultCreditDays": 15,
+    "defaultCreditLimit": 200000,
+    "autoReports": {
+      "daily": true,
+      "weekly": true,
+      "monthly": false
+    },
+    "alerts": {
+      "due": true,
+      "limit": true,
+      "truck": true,
+      "report": true,
+      "stock": false
+    },
+    "pdf": {
+      "paper": "a4",
+      "language": "english",
+      "showBalance": true,
+      "upiQr": true
+    }
+  }
+}
