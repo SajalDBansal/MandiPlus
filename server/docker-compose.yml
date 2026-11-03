@@ -1,0 +1,90 @@
+# MandiKhata backend — every process is its own service.
+#
+#   docker compose up -d postgres redis            # just the data stores (run Python on the host)
+#   docker compose up -d --build                   # everything except the voice agent
+#   docker compose --profile voice up -d --build   # + the LiveKit voice agent (needs keys in .env)
+#
+# Ports are offset (5435 / 6381 / 8010) so they don't clash with other local projects.
+
+x-app: &app
+  build:
+    context: .
+    target: app
+  env_file: .env
+  environment:
+    DATABASE_URL: postgresql://mandi:mandi@postgres:5432/mandikhata
+    REDIS_URL: redis://redis:6379/0
+    AUTO_MIGRATE: "false"
+  depends_on:
+    postgres: { condition: service_healthy }
+    redis: { condition: service_healthy }
+    migrate: { condition: service_completed_successfully }
+  restart: unless-stopped
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: mandi
+      POSTGRES_PASSWORD: mandi
+      POSTGRES_DB: mandikhata
+      TZ: Asia/Kolkata
+    ports: ["127.0.0.1:5435:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mandi -d mandikhata"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
+    ports: ["127.0.0.1:6381:6379"]
+    volumes: [redisdata:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  # One-shot: applies SQL migrations, then exits. Other services wait for it.
+  migrate:
+    build: { context: ., target: app }
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://mandi:mandi@postgres:5432/mandikhata
+    command: ["python", "-m", "mandikhata.migrate"]
+    depends_on:
+      postgres: { condition: service_healthy }
+    restart: "no"
+
+  api:
+    <<: *app
+    command: ["python", "-m", "mandikhata.api"]
+    ports: ["127.0.0.1:8010:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  worker:
+    <<: *app
+    command: ["python", "-m", "mandikhata.worker"]
+
+  scheduler:
+    <<: *app
+    command: ["python", "-m", "mandikhata.scheduler"]
+
+  agent:
+    <<: *app
+    build: { context: ., target: agent }
+    command: ["python", "-m", "mandikhata.agent", "start"]
+    profiles: ["voice"]
+
+volumes:
+  pgdata:
+  redisdata:
