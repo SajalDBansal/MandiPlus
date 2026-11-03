@@ -1,0 +1,249 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 1.25rem;
+
+  --background: #ebebea;
+  --shell: #f5f5f4;
+  --foreground: #151515;
+  --card: #ffffff;
+  --card-foreground: #151515;
+  --popover: #ffffff;
+  --popover-foreground: #151515;
+  --primary: #cc4410;
+  --primary-foreground: #ffffff;
+  --secondary: #f2f2f1;
+  --secondary-foreground: #151515;
+  --muted: #f4f4f3;
+  --muted-foreground: #646464;
+  --accent: #fbe3d6;
+  --accent-foreground: #9a320a;
+  --destructive: #b3261e;
+  --destructive-soft: #fce4e1;
+  --success: #1f7a3a;
+  --success-soft: #ddf0e2;
+  --warning: #7a4200;
+  --warning-soft: #fff4e5;
+  --border: #e6e6e5;
+  --input: #d8d8d6;
+  --ring: #cc4410;
+  --ink: #151515;
+  --ink-foreground: #ffffff;
+  --hero: #161616;
+  --hero-line: #161616;
+  --brand-text: #cc4410;
+  --udhaar: #f7b08f;
+
+  --chart-1: #cc4410;
+  --chart-2: #151515;
+  --chart-3: #f7b08f;
+  --chart-4: #9a320a;
+  --chart-5: #a3a3a3;
+}
+
+.dark {
+  --background: #0b0b0b;
+  --shell: #121212;
+  --foreground: #f2f2f2;
+  --card: #1c1c1c;
+  --card-foreground: #f2f2f2;
+  --popover: #1c1c1c;
+  --popover-foreground: #f2f2f2;
+  --primary: #cc4410;
+  --primary-foreground: #ffffff;
+  --secondary: #262626;
+  --secondary-foreground: #f2f2f2;
+  --muted: #242424;
+  --muted-foreground: #a3a3a3;
+  --accent: #3a1e12;
+  --accent-foreground: #f7a47c;
+  --destructive: #f07a6e;
+  --destructive-soft: #3a1714;
+  --success: #5cc07a;
+  --success-soft: #173a22;
+  --warning: #f5c27a;
+  --warning-soft: #3a2a10;
+  --border: #2e2e2e;
+  --input: #3a3a3a;
+  --ring: #f58a57;
+  --ink: #f2f2f2;
+  --ink-foreground: #151515;
+  --hero: #070707;
+  --hero-line: #2e2e2e;
+  --brand-text: #f58a57;
+  --udhaar: #f7b08f;
+
+  --chart-1: #e0571f;
+  --chart-2: #f2f2f2;
+  --chart-3: #f7b08f;
+  --chart-4: #f7a47c;
+  --chart-5: #6b6b6b;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 8px);
+  --radius-md: calc(var(--radius) - 6px);
+  --radius-lg: calc(var(--radius) - 4px);
+  --radius-xl: var(--radius);
+  --radius-2xl: calc(var(--radius) + 4px);
+  --radius-3xl: calc(var(--radius) + 10px);
+
+  --color-background: var(--background);
+  --color-shell: var(--shell);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-soft: var(--destructive-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-hero: var(--hero);
+  --color-hero-line: var(--hero-line);
+  --color-brand-text: var(--brand-text);
+  --color-udhaar: var(--udhaar);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+    -webkit-tap-highlight-color: transparent;
+  }
+  /* Browsers give <fieldset> `min-inline-size: min-content`, which lets wide
+     children (tables, long rows) push the page sideways on phones. */
+  fieldset {
+    min-inline-size: 0;
+  }
+  button,
+  a {
+    touch-action: manipulation;
+  }
+  [data-section] {
+    scroll-margin-top: 88px;
+  }
+  @media (min-width: 1024px) {
+    [data-section] {
+      scroll-margin-top: 24px;
+    }
+  }
+}
+
+@utility stripe-udhaar {
+  background: repeating-linear-gradient(135deg, var(--udhaar) 0 4px, #fbe3d6 4px 8px);
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ---- Desktop icon rail (sidebar) -------------------------------------------
+   Must fit the window without scrolling:
+     > 820px tall  44px items + section jump buttons
+     ≤ 820px       40px items, jump buttons hidden
+     ≤ 700px       36px items
+     ≤ 620px       32px items */
+/* Unlayered on purpose: beats utility classes such as LogoMark's size-10. */
+.rail {
+  --rail-item: 2.75rem;
+  --rail-gap: 0.375rem;
+  gap: var(--rail-gap);
+  padding-block: 0.75rem;
+}
+.rail-item {
+  width: var(--rail-item);
+  height: var(--rail-item);
+}
+.rail-logo {
+  width: var(--rail-item);
+  height: var(--rail-item);
+  margin-bottom: 0.25rem;
+  border-radius: 14px;
+  flex-shrink: 0;
+}
+.rail-divider {
+  height: 1px;
+  width: 1.75rem;
+  flex-shrink: 0;
+  margin-block: 0.25rem;
+  background: var(--border);
+}
+.rail-jump {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media (max-height: 820px) {
+  .rail {
+    --rail-item: 2.5rem;
+    --rail-gap: 0.25rem;
+  }
+  .rail-jump {
+    display: none;
+  }
+}
+@media (max-height: 700px) {
+  .rail {
+    --rail-item: 2.25rem;
+    --rail-gap: 0.125rem;
+    padding-block: 0.5rem;
+  }
+  .rail-divider {
+    margin-block: 0.125rem;
+  }
+}
+@media (max-height: 620px) {
+  .rail {
+    --rail-item: 2rem;
+    --rail-gap: 0;
+  }
+  .rail-logo {
+    font-size: 1rem;
+  }
+}
+
+/* Room for the phone bottom tab bar (and the iOS home indicator). */
+@utility pb-safe-nav {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
